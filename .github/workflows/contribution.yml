@@ -8,13 +8,13 @@ on:
         default: 'project'
       repo_count:
         description: 'Jumlah repository per akun'
-        default: 25
+        default: 1
       min_words:
         default: 2
       max_words:
         default: 3
       total_commits:
-        default: 1650
+        default: 1
       total_days:
         default: 365
       total_prs:
@@ -31,9 +31,6 @@ jobs:
       fail-fast: false
       matrix:
         include:
-          - account: Leonidas07022017
-            email: 132296852+Leonidas07022017@users.noreply.github.com
-            token_secret: pat1
           - account: MychelMendes
             email: 123704391+MychelMendes@users.noreply.github.com
             token_secret: pat2
