@@ -52,9 +52,12 @@ jobs:
           - account: vizser
             email: 118328578+vizser@users.noreply.github.com
             token_secret: pat8
+          - account: IJakkuJakkuI
+            email: 90386964+IJakkuJakkuI@users.noreply.github.com
+            token_secret: pat7
           - account: zerocooller
             email: 76772266+zerocooller@users.noreply.github.com
-            token_secret: pat7
+            token_secret: pat9
           - account: TheHabip
             email: 107498128+TheHabip@users.noreply.github.com
             token_secret: pat10
