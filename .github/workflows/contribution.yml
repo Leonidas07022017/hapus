@@ -144,7 +144,7 @@ jobs:
             git add -A
             git commit -m "Initial commit ($LANG)" || echo "ℹ️ Tidak ada perubahan untuk dikomit, lanjut..." 
             for attempt in {1..3}; do
-              git push origin main && break || sleep 3
+              git push origin main --force && break || sleep 3
             done
             cd ..
 
